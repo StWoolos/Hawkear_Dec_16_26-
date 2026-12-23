@@ -1,0 +1,188 @@
+# Created by Octave 5.2.0, Wed Dec 16 21:02:28 2026 GMT <unknown@Tower-PC>
+# name: TouchDetails
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 20
+# name: piSourcefilename
+# type: sq_string
+# elements: 1
+# length: 77
+C:\Users\St Woolos\HawkEarFiles\Recordings\stw\stw.20261216-2101.s12t12.7.wav
+
+
+# name: piRingingdatetime
+# type: sq_string
+# elements: 1
+# length: 13
+20261216-2101
+
+
+# name: piTower
+# type: sq_string
+# elements: 1
+# length: 39
+Newport, Cathedral Church of St. Woolos
+
+
+# name: piRingingname
+# type: sq_string
+# elements: 1
+# length: 7
+Touch 7
+
+
+# name: piStdev
+# type: scalar
+59.313101291032055
+
+
+# name: piStdevpercentStr
+# type: sq_string
+# elements: 1
+# length: 4
+31.5
+
+
+# name: piStdevPct
+# type: scalar
+31.548404162607373
+
+
+# name: piTouchlength
+# type: scalar
+349
+
+
+# name: piPiecelength
+# type: scalar
+384
+
+
+# name: piTouchDuration
+# type: sq_string
+# elements: 1
+# length: 15
+13 mins 52 secs
+
+
+# name: piPieceDuration
+# type: sq_string
+# elements: 1
+# length: 15
+15 mins 19 secs
+
+
+# name: piMethod
+# type: sq_string
+# elements: 1
+# length: 17
+Grandsire Cinques
+
+
+# name: piPealSpeed
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: string
+# type: sq_string
+# elements: 1
+# length: 13
+3 hrs 20 mins
+
+
+# name: numeric
+# type: scalar
+12014065.446843045
+
+
+
+
+# name: piNBells
+# type: scalar
+12
+
+
+# name: piRowsBadInPiece
+# type: scalar
+180
+
+
+# name: piTouchFaults
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 2
+# name: count
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: hand
+# type: scalar
+833
+
+
+# name: back
+# type: scalar
+889
+
+
+# name: all
+# type: scalar
+1722
+
+
+
+
+# name: mean
+# type: scalar struct
+# ndims: 2
+ 1 1
+# length: 3
+# name: hand
+# type: scalar
+45.101979856351228
+
+
+# name: back
+# type: scalar
+48.657612692589616
+
+
+# name: all
+# type: scalar
+46.572214033389351
+
+
+
+
+
+
+# name: piExpstring
+# type: sq_string
+# elements: 0
+
+
+# name: piRungon
+# type: string
+# elements: 0
+
+
+# name: piTenor
+# type: sq_string
+# elements: 1
+# length: 2
+12
+
+
+# name: piNumBellsRinging
+# type: sq_string
+# elements: 1
+# length: 2
+12
+
+
+
+
